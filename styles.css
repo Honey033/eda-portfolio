@@ -817,6 +817,18 @@ video.object {
   transform: translateY(0) scale(1);
 }
 
+.project-carousel.is-compact .project-carousel-frame {
+  min-height: 360px;
+}
+
+.project-carousel.is-compact .project-carousel-frame img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 420px);
+  max-height: 360px;
+  image-rendering: auto;
+}
+
 .project-carousel-button {
   position: absolute;
   top: 50%;

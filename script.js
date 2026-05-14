@@ -361,6 +361,7 @@ const projectGalleries = {
       {
         kicker: "Booklet System",
         title: "诅咒池 / 书记",
+        compact: true,
         media: curseBookMedia.map(asMedia),
       },
     ],
@@ -548,6 +549,7 @@ const createProjectCarousel = (carousel) => {
   const items = carousel.media.filter((item) => item.type === "image");
   const wrapper = document.createElement("section");
   wrapper.className = "project-carousel";
+  if (carousel.compact) wrapper.classList.add("is-compact");
 
   if (!items.length) return wrapper;
 
